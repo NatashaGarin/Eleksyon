@@ -1,0 +1,46 @@
+body {
+    background: #e8f5fd;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* TITLE */
+h2 {
+    font-weight: bold;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* TABLE */
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.table thead {
+    background: #667eea;
+    color: white;
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* MODAL */
+.modal-content {
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* INPUTS */
+.form-control {
+    border-radius: 8px;
+}
